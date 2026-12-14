@@ -352,4 +352,7 @@
 :where([data-theme="techblue"]) .vrm-wrap {
   overflow-x: auto;
   overflow-y: hidden;
+  /* 横向滚动条收细并贴合主题: 默认滚动条在卡片底部像一条灰杠 */
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-2) transparent;
 }
